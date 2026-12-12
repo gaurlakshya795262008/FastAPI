@@ -9,11 +9,12 @@ app = FastAPI(
 
 # Creating the route using the FastAPI
 
-@app.get("/")
+@app.get("/home")
 def home():
     return{
         "message":"This is the route for the FastAPI with the get request..."
     }
+
 
 
 

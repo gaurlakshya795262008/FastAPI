@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 149.99,
+    "category": "electronics",
+    "stock": 30
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 119.50,
+    "category": "electronics",
+    "stock": 18
+  },
+  {
+    "id": 3,
+    "name": "Cotton Hoodie",
+    "price": 49.99,
+    "category": "clothing",
+    "stock": 60
+  },
+  {
+    "id": 4,
+    "name": "Stainless Steel Bottle",
+    "price": 24.00,
+    "category": "accessories",
+    "stock": 85
+  },
+  {
+    "id": 5,
+    "name": "Running Shoes",
+    "price": 89.99,
+    "category": "clothing",
+    "stock": 45
+  },
+  {
+    "id": 6,
+    "name": "Laptop Backpack",
+    "price": 64.99,
+    "category": "accessories",
+    "stock": 22
+  }
+]

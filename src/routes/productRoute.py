@@ -11,10 +11,15 @@ def getAllProducts():
 
 #Path param creation
 @productRoute.get("/{id}")
-def getAllProducts(id:int):
+def getOneProducts(id:int):
     print(id)
     all_products = get_all_products()
-    return id, all_products[id]
+    for prod in all_products:
+        if prod["id"] == id:
+            return prod
+    return {
+            "message":"product is not found!"
+        }
 
 @productRoute.post("/create_products")
 def createNewProducts():

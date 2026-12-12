@@ -1,7 +1,20 @@
+# Created the Normal server of FastAPI
+
 from fastapi import FastAPI
 
 app = FastAPI(
     title="This is the FastAPI Server",
     description="This server is created to make the all the operations related to the FastAPI!"
 )
+
+# Creating the route using the FastAPI
+
+@app.get("/")
+def home():
+    return{
+        "message":"This is the route for the FastAPI with the get request..."
+    }
+
+
+
 

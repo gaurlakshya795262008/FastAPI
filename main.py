@@ -1,6 +1,7 @@
 # Created the Normal server of FastAPI
 
 from fastapi import FastAPI
+from src.routes.productRoute import productRoute
 
 app = FastAPI(
     title="This is the FastAPI Server",
@@ -16,6 +17,12 @@ def home():
     }
 
 
+# Integrating the external routes
+app.include_router(productRoute,prefix="/product")
+
+
+#http://localhost:8000/product/get_products
+#http://localhost:8000/product/create_products
 
 
 
